@@ -13,6 +13,8 @@
 ```diff
 - 💻 Software Developer
 + 💥 Mostly Self-Taught
++ 💀 Open-Source EVERYTHING
+- 💕 Kill proprietary 
 ```
 
 ### Interests
