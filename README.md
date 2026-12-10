@@ -17,12 +17,12 @@
 
 ### Interests
 
-🦀 Rust Lover
-🐍 Python Enjoyer
-📺 Anime enjoyer
-🖥️ NSO NERD OMGGFKFKL
-🐧 Arch linux btw
-⚙️ Metal Enthusiast
+- 🦀 Rust Lover
+- 🐍 Python Enjoyer
+- 📺 Anime enjoyer
+- 🖥️ NSO NERD OMGGFKFKL
+- 🐧 Arch linux btw
+- ⚙️ Metal Enthusiast
 
 <br clear="right">
 
