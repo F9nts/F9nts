@@ -1,8 +1,8 @@
-<h1 align="center"><em>👋 Hello, I'm sciaz.dev!</em></h1>
+<h1 align="center"><em>👋 Hello, I'm sicaz.dev!</em></h1>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust">
+  <img src="https://img.shields.io/badge/Rust-D34516?style=for-the-badge&logo=rust&logoColor=white" alt="Rust">
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
 </p>
 
@@ -13,16 +13,18 @@
 ```diff
 - 💻 Software Developer
 + 💥 Mostly Self-Taught
++ 💀 Open-Source EVERYTHING
+- 💕 Kill proprietary 
 ```
 
 ### Interests
 
-🦀 Rust Lover
-🐍 Python Enjoyer
-📺 Anime enjoyer
-🖥️ NSO NERD OMGGFKFKL
-🐧 Arch linux btw
-⚙️ Metal Enthusiast
+- 🦀 Rust Lover
+- 🐍 Python Enjoyer
+- 📺 Anime enjoyer
+- 🖥️ NSO NERD OMGGFKFKL
+- 🐧 Arch linux btw
+- ⚙️ Metal Enthusiast
 
 <br clear="right">
 
@@ -32,3 +34,9 @@ I dont actually use AI to write my descriptions, I just make silly jokes
 ## Skills
 
 💬 Breaking everything I touch, and blaming other people, even if its a solo project.
+
+<p align="center">
+  <a href="https://count.getloli.com">
+    <img src="https://count.getloli.com/@F9nts?theme=booru-helltaker" alt="Profile visits">
+  </a>
+</p>
