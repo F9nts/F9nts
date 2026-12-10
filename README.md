@@ -35,6 +35,8 @@ I dont actually use AI to write my descriptions, I just make silly jokes
 
 💬 Breaking everything I touch, and blaming other people, even if its a solo project.
 
+<p align="center"><em>Visitors:</em></p>
+
 <p align="center">
   <a href="https://count.getloli.com">
     <img src="https://count.getloli.com/@F9nts?theme=booru-helltaker" alt="Profile visits">
