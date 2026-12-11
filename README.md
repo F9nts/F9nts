@@ -1,5 +1,7 @@
 <h1 align="center"><em>👋 Hello, I'm sicaz.dev!</em></h1>
 
+<p align="center"><em>Secure, Rewrite, Open-Source</em></p>
+
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Rust-D34516?style=for-the-badge&logo=rust&logoColor=white" alt="Rust">
