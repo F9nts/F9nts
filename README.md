@@ -33,6 +33,7 @@
 
 ## Important thing
 I dont actually use AI to write my descriptions, I just make silly jokes
+The name sounding like "sick ass dev" was unintentional, and I didnt mean for it to be like that, I just spammed my keyboard, and it stuck
 
 ## Skills
 
