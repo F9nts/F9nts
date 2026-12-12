@@ -1,5 +1,7 @@
 <h1 align="center"><em>👋 Hello, I'm sicaz.dev!</em></h1>
 
+<p align="center"><em>Secure, Rewrite, Open-Source</em></p>
+
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Rust-D34516?style=for-the-badge&logo=rust&logoColor=white" alt="Rust">
@@ -23,13 +25,15 @@
 - 🐍 Python Enjoyer
 - 📺 Anime enjoyer
 - 🖥️ NSO NERD OMGGFKFKL
+- 🖥️ Addicted to Femme Soule
 - 🐧 Arch linux btw
 - ⚙️ Metal Enthusiast
 
 <br clear="right">
 
 ## Important thing
-I dont actually use AI to write my descriptions, I just make silly jokes
+- I dont actually use AI to write my descriptions, I just make silly jokes
+- The name sounding like "sick ass dev" was unintentional, and I didnt mean for it to be like that, I just spammed my keyboard, and it stuck
 
 ## Skills
 
