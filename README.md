@@ -10,7 +10,7 @@
 
 <hr>
 
-<img align="right" width="40%" src="femme-soule.jpg" alt="Hero image">
+<img align="right" width="40%" src="femme-soule.png" alt="Hero image">
 
 ```diff
 - 💻 Software Developer
