@@ -23,11 +23,8 @@
 
 - 🦀 Rust Lover
 - 🐍 Python Enjoyer
-- 📺 Anime enjoyer
-- 🖥️ NSO NERD OMGGFKFKL
 - 🖥️ Addicted to Femme Soule
 - 🐧 Arch linux btw
-- ⚙️ Metal Enthusiast
 
 <br clear="right">
 
