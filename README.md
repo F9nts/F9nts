@@ -1,4 +1,4 @@
-<h1 align="center"><em>👋 Hello, I'm sicaz.dev!</em></h1>
+<h1 align="center"><em>👋 Hello, I'm MikuNightly!</em></h1>
 
 <p align="center"><em>Secure, Rewrite, Open-Source</em></p>
 
@@ -29,8 +29,8 @@
 <br clear="right">
 
 ## Important thing
+
 - I dont actually use AI to write my descriptions, I just make silly jokes
-- The name sounding like "sick ass dev" was unintentional, and I didnt mean for it to be like that, I just spammed my keyboard, and it stuck
 
 ## Skills
 
