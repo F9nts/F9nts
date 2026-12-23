@@ -40,6 +40,7 @@
 
 <p align="center">
   <a href="https://count.getloli.com">
-    <img src="https://count.getloli.com/@F9nts?theme=booru-helltaker" alt="Profile visits">
+    <img src="https://count.getloli.com/@F9nts?theme=miku" 
+    alt="Profile visits">
   </a>
 </p>
