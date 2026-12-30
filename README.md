@@ -24,7 +24,7 @@
 - 🦀 Rust Lover
 - 🐍 Python Enjoyer
 - 🖥️ Addicted to Femme Soule
-- 🐧 Arch linux btw
+- 🐧 Fedora linux
 
 <br clear="right">
 
